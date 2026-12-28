@@ -1,0 +1,26 @@
+# Fichiers internes et non publiables (NE JAMAIS SUIVRE NI PUBLIER)
+INTERNAL_NOTE.txt
+*internal*
+*INTERNAL*
+*notes_privees*
+*.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# Donnees personnelles et brouillons locaux
+*identite*
+*matricule*
+*noms*
+GITHUB_READINESS.md
+
+# Environnements Python / Jupyter / OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
