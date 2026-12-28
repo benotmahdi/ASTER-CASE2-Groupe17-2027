@@ -1,0 +1,4 @@
+image,condition,dimensions,mean_R_EpCAM,mean_G,mean_B_noyaux,G17_fiji_results,Westhaven_raw,Northbridge_raw
+IF_NEG_01.tif,Negative,1448×1024,1.578399,1.308247,25.98585,1.578399,1.5784,25.9858
+IF_POS_01.tif,Positive,1448×1024,64.044999,1.308247,25.98585,64.044999,64.045,25.9858
+IF_TRT_01.tif,Treated,1448×1024,28.813156,1.308247,25.98585,28.813156,28.8132,25.9858

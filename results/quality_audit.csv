@@ -1,0 +1,35 @@
+lab,image,condition,metric,value,source_row,duplicate_exact,missing_value,out_of_range_pct,negative_count,out_of_range_if,decision
+Westhaven,IHC_TRT_03.tif,Treated,dab_area_pct,140.0,2,False,False,True,False,False,EXCLUS : pourcentage hors [0 ; 100] %
+Northbridge,VIAB_AFTER.tif,After,live_count,28.0,3,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_TRT_02.tif,Treated,dab_area_pct,9.67,4,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_POS_03.tif,Positive,dab_area_pct,54.3336,5,False,False,False,False,False,CONSERVÉ
+Westhaven,VIAB_AFTER.tif,After,live_count,81.0,6,False,False,False,False,False,CONSERVÉ
+Westhaven,VIAB_BEFORE.tif,Before,live_count,123.0,7,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_NEG_02.tif,Negative,dab_area_pct,,8,False,True,False,False,False,EXCLUS : valeur manquante (non imputée)
+Northbridge,IF_POS_01.tif,Positive,mean_red,25.9858,9,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_POS_01.tif,Positive,dab_area_pct,13.5839,10,False,False,False,False,False,CONSERVÉ
+Westhaven,IF_TRT_01.tif,Treated,mean_red,28.8132,11,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_TRT_01.tif,Treated,dab_area_pct,13.9272,12,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_POS_02.tif,Positive,dab_area_pct,9.3762,13,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_NEG_02.tif,Negative,dab_area_pct,32.7134,14,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_NEG_01.tif,Negative,dab_area_pct,0.0036,15,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_POS_03.tif,Positive,dab_area_pct,23.4672,16,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_NEG_02.tif,Negative,dab_area_pct,32.7134,17,True,False,False,False,False,EXCLUS : doublon exact (1re occurrence conservée)
+Northbridge,IHC_POS_01.tif,Positive,dab_area_pct,55.6947,18,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_TRT_01.tif,Treated,dab_area_pct,26.8348,19,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_NEG_01.tif,Negative,dab_area_pct,23.7401,20,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_POS_02.tif,Positive,dab_area_pct,56.499,21,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_TRT_02.tif,Treated,dab_area_pct,30.7633,22,False,False,False,False,False,CONSERVÉ
+Westhaven,VIAB_AFTER.tif,After,dead_count,45.0,23,False,False,False,False,False,CONSERVÉ
+Westhaven,IF_POS_01.tif,Positive,mean_red,64.045,24,False,False,False,False,False,CONSERVÉ
+Westhaven,IF_NEG_01.tif,Negative,mean_red,1.5784,25,False,False,False,False,False,CONSERVÉ
+Northbridge,VIAB_AFTER.tif,After,dead_count,27.0,26,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_TRT_03.tif,Treated,dab_area_pct,34.4531,27,False,False,False,False,False,CONSERVÉ
+Northbridge,IF_NEG_01.tif,Negative,mean_red,25.9858,28,False,False,False,False,False,CONSERVÉ
+Northbridge,IF_TRT_01.tif,Treated,mean_red,25.9858,29,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_NEG_03.tif,Negative,dab_area_pct,0.0,30,False,False,False,False,False,CONSERVÉ
+Northbridge,VIAB_BEFORE.tif,Before,dead_count,5.0,31,False,False,False,False,False,CONSERVÉ
+Westhaven,VIAB_BEFORE.tif,Before,dead_count,10.0,32,False,False,False,False,False,CONSERVÉ
+Westhaven,IHC_NEG_03.tif,Negative,dab_area_pct,50.3692,33,False,False,False,False,False,CONSERVÉ
+Northbridge,VIAB_BEFORE.tif,Before,live_count,52.0,34,False,False,False,False,False,CONSERVÉ
+Northbridge,IHC_NEG_01.tif,Negative,dab_area_pct,0.0036,35,True,False,False,False,False,EXCLUS : doublon exact (1re occurrence conservée)
