@@ -1,0 +1,5 @@
+condition,metric,export_file,minimum_area_px2,objects_in_export,objects_retained,area_min_px2,area_median_px2,area_max_px2,fiji_results_value,coherent
+Before,live_count,viab_before_green.csv,200,52,52,1126.0,2452.5,7930.0,52,True
+Before,dead_count,viab_before_red.csv,200,5,5,725.0,927.0,1067.0,5,True
+After,live_count,viab_after_green.csv,200,28,28,380.0,1512.0,2679.0,28,True
+After,dead_count,viab_after_red.csv,200,27,27,649.0,1399.0,2523.0,27,True

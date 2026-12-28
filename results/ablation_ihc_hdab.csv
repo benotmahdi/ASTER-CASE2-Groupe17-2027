@@ -1,0 +1,10 @@
+image,condition,python_DAB_0_150_pct,python_HEM_0_150_pct,G17_fiji_pct
+IHC_NEG_01.tif,Negative,0.0035,23.655,0.004
+IHC_NEG_02.tif,Negative,0.0,32.6088,0.0
+IHC_NEG_03.tif,Negative,0.0,50.2347,0.0
+IHC_POS_01.tif,Positive,55.6476,13.5447,55.551
+IHC_POS_02.tif,Positive,56.4573,9.3342,56.365
+IHC_POS_03.tif,Positive,54.2849,23.4031,54.186
+IHC_TRT_01.tif,Treated,26.7598,13.8861,26.617
+IHC_TRT_02.tif,Treated,30.6738,9.6321,30.503
+IHC_TRT_03.tif,Treated,34.364,23.808,34.196

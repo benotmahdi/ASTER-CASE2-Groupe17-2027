@@ -1,0 +1,5 @@
+image,condition,canal,count_min0_WH,count_min200_NB_G17,debris_exclus_lt200,debris_max_px2,debris_median_px2,retenus_min_px2,retenus_max_px2
+VIAB_BEFORE.tif,Before,green (live),123,52,71,190,6.0,1126,7930
+VIAB_BEFORE.tif,Before,red (dead),10,5,5,4,2.0,725,1067
+VIAB_AFTER.tif,After,green (live),81,28,53,195,8.0,380,2679
+VIAB_AFTER.tif,After,red (dead),45,27,18,46,3.5,649,2523

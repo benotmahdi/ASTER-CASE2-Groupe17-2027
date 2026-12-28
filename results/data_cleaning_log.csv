@@ -1,0 +1,6 @@
+etape,effectif,decision
+raw_rows,34,Source brute préservée intacte
+exact_duplicates,2,Première occurrence conservée
+missing_values,1,"Exclue des calculs, non imputée"
+impossible_dab_area_pct,1,Exclue (140 % > 100 %)
+retained_rows,30,Retenues pour comparison_all.csv
